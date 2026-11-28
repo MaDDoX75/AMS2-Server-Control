@@ -1,0 +1,133 @@
+{
+ "version": 1,
+ "updated": "2026-11-16",
+ "source": "The Game Central – gepflegt von MaDDoX",
+ "races": [
+  {
+   "name": "Motul 12 Hours of Sepang",
+   "series": "GT / Langstrecke",
+   "track": "Sepang International Circuit",
+   "country": "Malaysia",
+   "country_en": "Malaysia",
+   "ams2": "",
+   "status": "ok",
+   "note": "Kostenloser Livestream auf YouTube; von Ende November auf Dezember verschoben",
+   "note_en": "",
+   "start": "2026-12-12",
+   "end": "2026-12-13"
+  },
+  {
+   "name": "DNLS Saisonauftakt (Sim-Racing)",
+   "series": "Digitale NLS (DNLS)",
+   "track": "Nürburgring Nordschleife",
+   "country": "",
+   "country_en": "",
+   "ams2": "Nordschleife 2025",
+   "status": "ok",
+   "note": "Auftakt der 8. Saison der digitalen Nürburgring Langstrecken-Serie",
+   "note_en": "",
+   "start": "2026-12-19",
+   "end": "2026-12-19"
+  },
+  {
+   "name": "24h Kyalami",
+   "series": "24H Series",
+   "track": "Kyalami",
+   "country": "Südafrika",
+   "country_en": "South Africa",
+   "ams2": "Kyalami",
+   "status": "ok",
+   "note": "Ersatz für die abgesagten 24h Dubai",
+   "note_en": "",
+   "start": "2027-01-09",
+   "end": "2027-01-10"
+  },
+  {
+   "name": "24h Daytona (Rolex 24)",
+   "series": "IMSA",
+   "track": "Daytona",
+   "country": "USA",
+   "country_en": "USA",
+   "ams2": "Daytona Sports Car Course",
+   "status": "ok",
+   "note": "",
+   "note_en": "",
+   "start": "2027-01-30",
+   "end": "2027-01-31"
+  },
+  {
+   "name": "24h Nürburgring",
+   "series": "IGTC / Solo",
+   "track": "Nürburgring",
+   "country": "Deutschland",
+   "country_en": "Germany",
+   "ams2": "Nordschleife 24 Hour 2025",
+   "status": "ok",
+   "note": "100 Jahre Nürburgring; Prolog: 02.–04.04., Qualifiers: 30.04.–02.05.",
+   "note_en": "",
+   "start": "2027-05-29",
+   "end": "2027-05-30"
+  },
+  {
+   "name": "24h Le Mans",
+   "series": "FIA WEC",
+   "track": "Circuit de la Sarthe",
+   "country": "Frankreich",
+   "country_en": "France",
+   "ams2": "Circuit des 24 Heures du Mans",
+   "status": "ok",
+   "note": "Rennstart Sa. 16:00 Uhr MESZ; Hyperpole am Do. 10.06.",
+   "note_en": "",
+   "start": "2027-06-12T16:00:00+02:00",
+   "end": "2027-06-13"
+  },
+  {
+   "name": "24h Spa",
+   "series": "GTWC Europe / IGTC",
+   "track": "Spa-Francorchamps",
+   "country": "Belgien",
+   "country_en": "Belgium",
+   "ams2": "Spa-Francorchamps 2022",
+   "status": "ok",
+   "note": "",
+   "note_en": "",
+   "start": "2027-06-26",
+   "end": "2027-06-27"
+  },
+  {
+   "name": "24h Barcelona",
+   "series": "24H Series",
+   "track": "Circuit de Barcelona-Catalunya",
+   "country": "Spanien",
+   "country_en": "Spain",
+   "ams2": "Circuit de Barcelona-Catalunya GP",
+   "status": "ok",
+   "note": "",
+   "note_en": "",
+   "start": "2027-09-11",
+   "end": "2027-09-12"
+  },
+  {
+   "name": "Yas 12 Hours",
+   "series": "24H Series Middle East",
+   "track": "Yas Marina Circuit",
+   "country": "Abu Dhabi",
+   "country_en": "Abu Dhabi",
+   "ams2": "",
+   "status": "cancelled",
+   "note": "Aufgrund der Sicherheitslage im Nahen Osten gestrichen",
+   "note_en": ""
+  },
+  {
+   "name": "Gulf 12 Hours",
+   "series": "IGTC / Solo",
+   "track": "Yas Marina Circuit",
+   "country": "Abu Dhabi",
+   "country_en": "Abu Dhabi",
+   "ams2": "",
+   "status": "postponed",
+   "note": "Aufgrund der Sicherheitslage im Nahen Osten auf Winter 2027/28 verlegt",
+   "note_en": ""
+  }
+ ]
+}

@@ -1,4 +1,4 @@
-<p align="center"><img src="images/banner.png" width="620" alt="AMS2 Server Control"></p>
+<p align="center"><img src="images/ams2_sc_logo.png" width="520" alt="AMS2 Server Control"></p>
 
 <p align="center"><b>Deutsch</b> · <a href="README.md">English</a></p>
 
@@ -13,6 +13,34 @@ GUI für den **Automobilista 2 Dedicated Server**: Server installieren und einri
 - **Keine Flags berechnen, keine Config-Dateien im Editor bearbeiten** – alles läuft über die Oberfläche.
 - **Tool herunterladen, starten – fertig:** Dein AMS2-Server wird so eingerichtet, wie du es willst.
 - **Läuft überall:** auf deinem Gaming-PC, auf einem alten PC oder Notebook. Erstelle und verwalte deinen AMS2 Dedicated Server, wie und wo du willst.
+
+## Die Highlights
+
+- **Automatisch erzeugte Website** – Meisterschaften, Ergebnisse, Fahrerkarten, Rangliste, Statistik und Rennkalender – erstellt das Tool selbst und lädt sie per **FTPS-Upload** automatisch auf deinen Webspace
+- **Discord-Posts** – Online-Status des Servers, Ergebnisse nach jedem Rennen, neue Meisterschaften und Termine – automatisch in deinen Discord-Kanälen
+- **Knopf »Jetzt beitreten«** – auf der Website und in Discord: ein Klick startet AMS2 und verbindet direkt mit deinem Server
+- **Eigenes Ranking-System** – Punkte, Rangliste, Saison- und Gesamtwertung – im Spiel mit `!rank` und auf der Website
+- **Achievements & Statistiken** – Abzeichen, Rekorde, Lieblingsstrecken und -autos – im Spiel (`!mystats`, `!achievements`) und auf der Website
+- **Statistik pro Session und für alle Zeiten** – das Ergebnis jedes einzelnen Rennens und die Gesamtstatistik seit dem ersten Rennen
+- **Idioten-Regel** – wer andere abschießt, sammelt Punkte: erst Verwarnung, dann Kick
+- **Automatische Strafen und Banns** – Rennsperren und Banns ohne Admin, mit Strafregister und zweiter Chance für alle, die wieder fair fahren
+- **Export & Import** – Server-Einstellungen, Meisterschaften und mehr sichern und auf einen anderen PC übertragen
+- **Echte Rennserien & echte Rennen** – fertige Kalender von GT3 bis Gruppe C und Formel 1, dazu auf der Website ein Band mit dem nächsten großen echten Rennen (24h Le Mans, Spa, Nürburgring …)
+- **Eigenes Design & zwei Sprachen** – Website in deinen Farben (z. B. Vorlage »THC« in Grün), Besucher schalten selbst zwischen Deutsch und Englisch um
+
+## Screenshots
+
+*Zum Vergrößern anklicken. Die Bilder zeigen die englische Oberfläche – das Tool gibt es auf Deutsch und Englisch.*
+
+<table>
+<tr><td width="50%" align="center"><a href="images/screenshots/overview.jpg"><img src="images/screenshots/overview.jpg" width="420" alt="Hauptfenster: Server-Status, Strecke, Session, Live-Reihenfolge"></a><br><sub>Hauptfenster: Server-Status, Strecke, Session, Live-Reihenfolge</sub></td><td width="50%" align="center"><a href="images/screenshots/website-overview.jpg"><img src="images/screenshots/website-overview.jpg" width="420" alt="Website: nächstes Rennen mit Countdown, News, Tabelle"></a><br><sub>Website: nächstes Rennen mit Countdown, News, Tabelle</sub></td></tr>
+<tr><td width="50%" align="center"><a href="images/screenshots/setup-1-server.jpg"><img src="images/screenshots/setup-1-server.jpg" width="420" alt="Einrichtungs-Assistent: Server finden oder installieren"></a><br><sub>Einrichtungs-Assistent: Server finden oder installieren</sub></td><td width="50%" align="center"><a href="images/screenshots/setup-3-network.jpg"><img src="images/screenshots/setup-3-network.jpg" width="420" alt="Netzwerk-Check: damit Freunde beitreten können"></a><br><sub>Netzwerk-Check: damit Freunde beitreten können</sub></td></tr>
+<tr><td width="50%" align="center"><a href="images/screenshots/getting-started.jpg"><img src="images/screenshots/getting-started.jpg" width="420" alt="Erste Schritte – mit Import vom alten PC"></a><br><sub>Erste Schritte – mit Import vom alten PC</sub></td><td width="50%" align="center"><a href="images/screenshots/router-guide.jpg"><img src="images/screenshots/router-guide.jpg" width="420" alt="Router-Anleitung (FRITZ!Box mit Bildern)"></a><br><sub>Router-Anleitung (FRITZ!Box mit Bildern)</sub></td></tr>
+<tr><td width="50%" align="center"><a href="images/screenshots/quick-race.jpg"><img src="images/screenshots/quick-race.jpg" width="420" alt="Schnellrennen: Strecke, Autos, Ablauf, Wetter, Regeln"></a><br><sub>Schnellrennen: Strecke, Autos, Ablauf, Wetter, Regeln</sub></td><td width="50%" align="center"><a href="images/screenshots/race-series.jpg"><img src="images/screenshots/race-series.jpg" width="420" alt="Meisterschaft aus fertigen Rennserien"></a><br><sub>Meisterschaft aus fertigen Rennserien</sub></td></tr>
+<tr><td width="50%" align="center"><a href="images/screenshots/schedule.jpg"><img src="images/screenshots/schedule.jpg" width="420" alt="Termine & Zeitplaner mit Autostart"></a><br><sub>Termine & Zeitplaner mit Autostart</sub></td><td width="50%" align="center"><a href="images/screenshots/penalties.jpg"><img src="images/screenshots/penalties.jpg" width="420" alt="Strafen & Idioten-Regel"></a><br><sub>Strafen & Idioten-Regel</sub></td></tr>
+<tr><td width="50%" align="center"><a href="images/screenshots/discord.jpg"><img src="images/screenshots/discord.jpg" width="420" alt="Discord: Status, Ergebnisse, Meisterschaften"></a><br><sub>Discord: Status, Ergebnisse, Meisterschaften</sub></td><td width="50%" align="center"><a href="images/screenshots/driver-card.jpg"><img src="images/screenshots/driver-card.jpg" width="420" alt="Website: Fahrerkarte mit Statistik und Abzeichen"></a><br><sub>Website: Fahrerkarte mit Statistik und Abzeichen</sub></td></tr>
+<tr><td width="50%" align="center"><a href="images/screenshots/website-calendar.jpg"><img src="images/screenshots/website-calendar.jpg" width="420" alt="Website: Rennkalender mit Kalender-Abo"></a><br><sub>Website: Rennkalender mit Kalender-Abo</sub></td></tr>
+</table>
 
 ## Installation
 
@@ -133,7 +161,7 @@ Alle Speicher-Knöpfe zeigen, ob etwas noch nicht gespeichert ist: **rot mit »�
   1. **Grundlagen**: Name, **Startwerte laden aus** und **Fahrzeuge**. Die Startwerte kommen aus dem aktuellen Schnellrennen oder einer Vorlage und gelten sofort; danach passt du alles direkt in den Feldern darunter an. Der Knopf **★ Rennserie** zeigt die gewählte Serie, z. B. »★ IMSA WeatherTech 2026«. Im Kasten **Fahrzeuge** wählst du wie im Schnellrennen Freie Wahl, Eine Klasse, Multiclass (mit max. Autos pro Klasse) oder Festes Auto. **★ Rennserie** füllt die Fahrzeuge automatisch aus, filtert in Schritt 2 die Strecken (»Passend zur Klasse«) und zeigt dort nur die Kalender dieser Serie. Regeln, Fahrhilfen, Ablauf, Startfeld und KI kommen aus dem Setup.
   2. **Strecken**: Strecken links per **Drag & Drop** in den Rennkalender ziehen (oder doppelklicken), Reihenfolge per Ziehen ändern, zurück nach links ziehen oder »Entfernen« löscht. Pro Rennen: Datum (im Spiel), Startzeit, Wetter und Renndauer in **Runden**, **Minuten** oder **wie im Setup**. »Dauer für alle Rennen übernehmen« setzt Dauer und Art für den ganzen Kalender.
      **Rennserie als Streckenquelle**: Oben steht zuerst »— keine Rennserie (alle Strecken) —«, links siehst du dann alle Strecken. Wählst du eine Rennserie, zeigt die Liste links **nur deren Rennen** mit Originaldatum, Länge und Ersatz-Hinweis; Rennen, die schon im Kalender sind, haben ein ✓. Einzeln per Doppelklick oder Ziehen holen (mit Datum, Dauer und Ersatz-Hinweis) oder **Alle übernehmen** (ersetzen oder hinten anhängen). Serien lassen sich mischen. **🎲 Zufalls-Saison** würfelt einen Kalender aus Strecken, die zur Klasse passen (ohne Wiederholung), **🎲 Wetter würfeln** das Wetter aller Rennen und **🎲** neben dem Datum ein zufälliges Datum.
-     **Kalender einer echten Rennserie**: GT World Challenge Europe (auch nur Sprint oder nur Endurance), DTM, ADAC GT Masters, IMSA GTD und Intercontinental GT Challenge, jeweils 2022 bis 2026 (gleiche Kalender zusammengefasst) mit den echten Terminen. Neu: IMSA WeatherTech 2026, IMSA DPi-Ära 2019, WEC 2026, Le Mans Series 2005, FIA GT 2005, Porsche Supercup 2026, Lamborghini Super Trofeo Europe 2026 und DTM 1991/1992 (Gruppe A). Langstreckenrennen laufen dabei automatisch nach Zeit. Dazu der Kalender **Langstrecken-Klassiker** (Daytona 24h, Bathurst 12h, Sebring 12h, Imola 6h, Nürburgring 24h, Le Mans 24h, Spa 24h, Watkins Glen 6h, Interlagos 6h, Monza 6h, Kyalami 9h, Petit Le Mans 10h): Diese Rennen laufen automatisch nach Zeit, die Dauer ist pro Rennen änderbar (bis 1440 Minuten). Strecken, die AMS2 nicht hat, werden durch eine ähnliche ersetzt und im Kalender markiert (z. B. »Ersatz für Norisring«). »Durch gewählte Strecke ersetzen« tauscht die Strecke eines Rennens.
+     **Kalender einer echten Rennserie**: GT World Challenge Europe (auch nur Sprint oder nur Endurance), DTM, ADAC GT Masters, IMSA GTD und Intercontinental GT Challenge, jeweils 2022 bis 2026 (gleiche Kalender zusammengefasst) mit den echten Terminen. Dazu IMSA WeatherTech 2026, IMSA DPi-Ära 2019, WEC 2026, Le Mans Series 2005, FIA GT 2005, Porsche Supercup 2026, Lamborghini Super Trofeo Europe 2026, DTM 1991/1992 (Gruppe A) und neu bei den **Klassikern**: **BMW M1 Procar 1979**, **Formel 1 1988** und **1991** (historische Layouts), **Gruppe C 1989** (mit Le Mans als Bonus) und **FIA GT 1997/1998** (GT1). Langstreckenrennen laufen dabei automatisch nach Zeit. Dazu der Kalender **Langstrecken-Klassiker** (Daytona 24h, Bathurst 12h, Sebring 12h, Imola 6h, Nürburgring 24h, Le Mans 24h, Spa 24h, Watkins Glen 6h, Interlagos 6h, Monza 6h, Kyalami 9h, Petit Le Mans 10h): Diese Rennen laufen automatisch nach Zeit, die Dauer ist pro Rennen änderbar (bis 1440 Minuten). Strecken, die AMS2 nicht hat, werden durch eine ähnliche ersetzt und im Kalender markiert (z. B. »Ersatz für Norisring«). »Durch gewählte Strecke ersetzen« tauscht die Strecke eines Rennens.
   3. **Punkte**: eigene Punkte, Extrapunkte und Prozent-Regel nur für diese Meisterschaft (vorbelegt mit den Standardwerten). Dazu **Dauerbetrieb (Community-Modus)**: Ist eine einstellbare Zeit lang niemand online, wird das Rennen ohne Wertung übersprungen und das nächste geladen; am Kalender-Ende geht es von vorn los – wahlweise laufen die Punkte weiter oder es beginnt eine neue Saison (die alte bleibt als Archiv in der Liste). Optional wird das Wetter bei jedem Rennen neu gewürfelt.
   4. **Prüfen** und speichern.
 - **Nächstes Rennen starten**: stellt Strecke, Datum, Uhrzeit, Wetter und alle Regeln des nächsten Rennens ein und startet den Server neu. Den Knopf gibt es auch in der Übersicht, solange eine Meisterschaft läuft. Nach dem Rennen hakt das Tool es automatisch ab.
@@ -222,6 +250,8 @@ Rechtsklick auf einen Fahrer:
 - **Dauerhaft bannen**: Die Steam-ID kommt zusätzlich auf die Sperrliste in der `server.cfg` und bleibt auch nach Neustarts gesperrt
 - **Als VIP eintragen / austragen**
 
+Wer schon auf dem Server war und gegangen ist, bleibt grau als **»Offline · zuletzt HH:MM«** unten in der Liste stehen, bis das Tool neu startet.
+
 Vor jedem Kick oder Bann fragt das Tool optional nach einem Grund. Dann geht eine Nachricht in den Chat, z. B. „[Admin] XY wird in 5 Sekunden gekickt. Grund: …“. 5 Sekunden später folgt der Kick.
 
 Die Sperrliste steht auf der Seite **Strafen** → Sperrliste. Mit „Entbannen“ wird ein Spieler wieder aus der `server.cfg` entfernt. Das gilt ab dem nächsten Neustart.
@@ -235,6 +265,7 @@ Einige Funktionen laufen direkt im Server. Das Tool legt dafür beim Speichern d
 
   | Befehl | Antwort |
   |---|---|
+  | `!menu` | **Menü mit Zahlen** (neu in v0.27): 1 Statistik · 2 Rangliste (Mein Platz, Top 5 Saison/Legenden) · 3 Nächstes Rennen · 4 Achievements · 5 Strecke & Rekord · 6 Links · 9 zurück · 0 schließen – schließt nach 60 s von selbst (beantwortet das Tool) |
   | `!rank` | eigener Platz in der Rangliste, Punkte, Siege, Podien, Rennen |
   | `!top` | Top 5 des Servers |
   | `!best` | eigene Bestzeit auf dieser Strecke in der eigenen Klasse |
@@ -244,7 +275,7 @@ Einige Funktionen laufen direkt im Server. Das Tool legt dafür beim Speichern d
   | `!mystats` | eigene Statistik: Rennen, Siege, Podien, Poles, Runden, Status, Achievements (beantwortet das Tool) |
   | `!achievements` | eigene Achievements und das nächste Ziel (beantwortet das Tool) |
   | `!discord` | Link zu eurem Discord (aus »Link für {link}« oder der Website, beantwortet das Tool) |
-  | `!help` | Liste der Befehle |
+  | `!help` | Hinweis auf `!menu`, Kurzbefehle, `!nodata` / `!data` |
 
 - **Ergebnisse**: Nach jeder Session (Training, Quali, Rennen) speichert das Addon das Ergebnis. Das Tool archiviert es dauerhaft in `ServerControl\results`, auch wenn es beim Rennen nicht offen war (das Addon hält die letzten 200 Sessions vor).
 - **Rangliste**: Das Addon zählt Punkte, Siege und Podien selbst mit, damit `!rank` auch ohne Tool funktioniert. Sie beginnt bei null, sobald v0.12 läuft.
@@ -314,11 +345,14 @@ Einige Funktionen laufen direkt im Server. Das Tool legt dafür beim Speichern d
 - Aufbau mit **Reitern**: **Übersicht** (wechselnde News, nächstes Rennen mit Countdown, letztes Podium mit Konfetti, Tabelle Top 5, Fun-Facts), **Meisterschaft** (alle Meisterschaften als Kärtchen, Punkte-Verlauf, Champions-Galerie), **Ergebnisse**, **Fahrer**, **Statistik** (mit Ehrenpreisen) und **Server-Regeln** (Servername zum Kopieren, Anleitung zum Beitreten, Regeln aus den Einstellungen plus eigene Regeln).
 - Unter **Website → Bereiche & Regeln** lässt sich jeder Bereich ein- und ausschalten; eigene Regeln trägst du im Feld **Server-Regeln** ein (eine pro Zeile).
 - **Achievements** mit eigenen runden Abzeichen (Bronze bis Platin, per Klick groß): nicht erreichte sind ausgegraut, neue (letzte 7 Tage) ploppen auf, wackeln und leuchten mit »NEU!« – dazu einmal pro Besucher eine Einblendung mit Konfetti.
-- **3 Designs** (TGC, Dunkel, Hell, dazu Auto) – Besucher schalten oben rechts selbst um; Standard im Tool wählbar.
+- **Designs**: TGC (Standard), Blau und Hell – dazu ein **eigenes Design** (Website → Allgemein → »Eigenes Design …«: Name, 5 Farben mit Farbrad, Live-Vorschau und Lesbarkeits-Prüfung; Vorlagen TGC, **THC (Grün, »Tapes Hold Cars«)**, Blau, Rot, Lila). Grafiken werden passend eingefärbt, Werbebilder nicht. Unter **»Zum Umschalten anbieten«** legst du fest, welche Designs Besucher oben rechts wählen können.
+- **Sprache DE / EN**: Die Seite richtet sich nach dem Browser des Besuchers; oben kann jeder selbst umschalten.
+- **Echte Rennen**: Über »Unsere Meister« zeigt ein Band das nächste große echte Rennen mit Countdown – mit Hinweis, wenn auf deinem Server ein passendes Rennen geplant ist (»Bei uns: … – fahr mit!«). Die Termine pflegt The Game Central, das Tool holt sie bei der Update-Suche.
+- **Kopfbereich**: unter dem Server-Status die Infos zum laufenden Rennen – Training, Quali und Rennen (vorbei rot, läuft grün), Wetter und Uhrzeit im Spiel.
 - **Virtuelle Reparaturkosten** (Gag): jeder Aufprall im Rennen wird je nach Stärke und Fahrzeugklasse in Euro umgerechnet – auf der Fahrerkarte (verursacht, abbekommen, teuerster Crash, Angebot der BUSTED Versicherung), in der Rangliste und als Ehrenpreis »Abrissbirne«.
 - **Gag-Werbung** (abschaltbar): Apex Kaffee, Ballast-Diät, Kiesbett Reisen, Boxenfunk Energy, BUSTED Versicherung, Flutsch-Öl, Green Flag Apotheke, Boxengasse TV und Boxenstopp Carwash – mit wechselnden Bildern an mehreren Stellen, ein Klick öffnet eine kleine Spaß-Seite mit großem Bild.
 - **Beispieldaten** zum Ausprobieren (Standard an) – zeigen, wie die Seite mit vielen Rennen aussieht. Abschalten, sobald genug eigene Rennen da sind.
-- Aktualisiert sich nach jedem Rennen, beim Start/Stopp des Servers und per Knopf. Steam-IDs stehen nicht auf der Seite. Hochladen ins Internet kommt mit v0.3.
+- Aktualisiert sich nach jedem Rennen, beim Start/Stopp des Servers und per Knopf. Steam-IDs stehen nicht auf der Seite. Ins Internet kommt sie über **Website → Hochladen** (FTPS).
 
 ## Damit Freunde beitreten können
 
